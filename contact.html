@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - Portfolio CV</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav>
+            <div class="logo">
+                <span>👨‍💻 Thai Gia Huy</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="about.html">Giới Thiệu</a></li>
+                <li><a href="projects.html">Dự Án</a></li>
+                <li><a href="contact.html" class="active">Liên Hệ</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-content">
+            <h1>Hãy <span>Liên Hệ</span> Tôi</h1>
+            <p>Tôi rất muốn lắng nghe ý kiến của bạn</p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="light-bg">
+        <div class="section-title">📞 Liên Hệ</div>
+        <p class="section-description">Có thắc mắc? Hãy gửi cho tôi một tin nhắn</p>
+
+        <div class="contact-container">
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h3>Thông Tin Liên Hệ</h3>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p><a href="mailto:email@example.com" style="color: var(--primary-color); text-decoration: none;">tghuyb25038@cusc.ctu.edu.vn</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-details">
+                        <h4>Số Điện Thoại</h4>
+                        <p><a href="tel:+84123456789" style="color: var(--primary-color); text-decoration: none;">+84 796819791</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h4>Địa Chỉ</h4>
+                        <p>Thành phố Cần Thơ, Việt Nam</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">⏰</div>
+                    <div class="contact-details">
+                        <h4>Giờ Làm Việc</h4>
+                        <p>Thứ 2 - Thứ 6: 9:00 - 18:00<br>Thứ 7 - Chủ nhật: Nghỉ</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 3rem;">
+                    <h4 style="margin-bottom: 1rem;">Kết Nối Với Tôi</h4>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" title="Facebook">f</a>
+                        <a href="https://twitter.com" target="_blank" title="Twitter">𝕏</a>
+                        <a href="https://linkedin.com" target="_blank" title="LinkedIn">in</a>
+                        <a href="https://github.com" target="_blank" title="GitHub">⚡</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="fullName">Họ Tên *</label>
+                        <input 
+                            type="text" 
+                            id="fullName" 
+                            name="fullName" 
+                            placeholder="Nhập họ tên của bạn"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="Nhập email của bạn"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Số Điện Thoại *</label>
+                        <input 
+                            type="tel" 
+                            id="phone" 
+                            name="phone" 
+                            placeholder="Nhập số điện thoại của bạn"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Nội Dung Tin Nhắn *</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            placeholder="Nhập nội dung tin nhắn của bạn..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Gửi Tin Nhắn</button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section>
+        <div class="section-title">❓ Câu Hỏi Thường Gặp</div>
+        <p class="section-description">Nếu bạn có những câu hỏi phổ biến, đây có thể sẽ giúp bạn</p>
+
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div style="margin-bottom: 2rem; padding: 1.5rem; background: white; border-radius: 0.8rem; box-shadow: var(--shadow); border-left: 4px solid var(--primary-color);">
+                <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;">Thời gian phản hồi của bạn là bao lâu?</h4>
+                <p style="color: var(--text-light);">Tôi cố gắng phản hồi tất cả các tin nhắn trong vòng 24 giờ. Trong các ngày cuối tuần, thời gian phản hồi có thể sẽ lâu hơn.</p>
+            </div>
+
+            <div style="margin-bottom: 2rem; padding: 1.5rem; background: white; border-radius: 0.8rem; box-shadow: var(--shadow); border-left: 4px solid var(--primary-color);">
+                <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;">Bạn có cung cấp dịch vụ tự do không?</h4>
+                <p style="color: var(--text-light);">Có, tôi có thể nhận các dự án tự do. Vui lòng liên hệ để thảo luận về chi tiết dự án, ngân sách và thời gian hoàn thành.</p>
+            </div>
+
+            <div style="margin-bottom: 2rem; padding: 1.5rem; background: white; border-radius: 0.8rem; box-shadow: var(--shadow); border-left: 4px solid var(--primary-color);">
+                <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;">Bạn sử dụng những công nghệ gì?</h4>
+                <p style="color: var(--text-light);">Tôi chuyên về React, Vue.js, Node.js, Python, MySQL, MongoDB và các công nghệ hiện đại khác. Tôi cũng sẵn sàng học những công nghệ mới khi cần thiết.</p>
+            </div>
+
+            <div style="padding: 1.5rem; background: white; border-radius: 0.8rem; box-shadow: var(--shadow); border-left: 4px solid var(--primary-color);">
+                <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;">Bạn có hỗ trợ bảo trì sau khi triển khai không?</h4>
+                <p style="color: var(--text-light);">Vâng, tôi cung cấp các gói bảo trì linh hoạt sau khi dự án được triển khai. Điều này bao gồm bug fixes, cập nhật bảo mật và thêm tính năng mới.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>👨‍💻 MyPortfolio</h4>
+                <p>Một portfolio chuyên nghiệp được xây dựng với HTML, CSS và JavaScript.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liên Kết</h4>
+                <ul>
+                    <li><a href="index.html">Trang Chủ</a></li>
+                    <li><a href="about.html">Giới Thiệu</a></li>
+                    <li><a href="projects.html">Dự Án</a></li>
+                    <li><a href="contact.html">Liên Hệ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Thông Tin Liên Hệ</h4>
+                <p>📧 tghuyb25038@cusc.ctu.edu.vn</p>
+                <p>📱 +84 796819791</p>
+                <p>📍 Thành phố Cần Thơ, Việt Nam</p>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 MyPortfolio. Tất cả quyền được bảo lưu.</p>
+            <div class="footer-socials">
+                <a href="https://facebook.com" target="_blank" title="Facebook">f</a>
+                <a href="https://twitter.com" target="_blank" title="Twitter">𝕏</a>
+                <a href="https://linkedin.com" target="_blank" title="LinkedIn">in</a>
+                <a href="https://github.com" target="_blank" title="GitHub">⚡</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
